@@ -1,0 +1,1 @@
+const DB_PASSWORD = "m1CBZ5MVyEOOsxrM";
